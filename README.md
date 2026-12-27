@@ -564,7 +564,6 @@
 
 ## Rust 
 
-- [joeseesun/sip](https://github.com/joeseesun/sip) - Sip 细品 · 在 Mac 上读 RSS 和电子书，逐句听播客，重温划线与生词。 | A native macOS reader for RSS, ebooks and podcasts with bilingual transcripts and AI assistance.
 - [storytold/craft-anything](https://github.com/storytold/craft-anything) - Craft Anything: understand how any software works, and craft your own.
 - [longbridge/nsh](https://github.com/longbridge/nsh) - Native Shell is a native UI framework for iOS, Android, macOS, Windows, Linux and the web, built in Rust.
 - [liseami/CCBaga](https://github.com/liseami/CCBaga) - 
@@ -678,6 +677,7 @@
 
 ## TypeScript 
 
+- [joeseesun/sip](https://github.com/joeseesun/sip) - Sip 细品 · 在 Mac 上读 RSS 和电子书，逐句听播客，重温划线与生词。 | A native macOS reader for RSS, ebooks and podcasts with bilingual transcripts and AI assistance.
 - [UsefulSoftwareCo/executor](https://github.com/UsefulSoftwareCo/executor) - The missing integration layer for AI agents. Let them call any OpenAPI / MCP / GraphQL / custom js functions in secure environment.
 - [AdityaKodez/winkfold](https://github.com/AdityaKodez/winkfold) - Animated, interactive SVG avatars for React, RSC & the web — drop-in boring-avatars replacement (163 characters, zero deps)
 - [bilalgursen/liquid-glass](https://github.com/bilalgursen/liquid-glass) - Open-source glass controls for React: every button, switch and slider is a refracting WebGL lens with spring physics.
@@ -728,7 +728,7 @@
 - [benjitaylor/liveline](https://github.com/benjitaylor/liveline) - Real-time animated line chart for React.
 - [motiful/cc-gateway](https://github.com/motiful/cc-gateway) - AI API identity gateway — reverse proxy that normalizes device fingerprints and telemetry for privacy-preserving API proxying
 - [livetap/livetap](https://github.com/livetap/livetap) - Push live data streams into your AI coding agent. MQTT, WebSocket, file tailing → expression watchers → Claude Code Channels alerts.
-- [collabs-inc/collab-public](https://github.com/collabs-inc/collab-public) - Collaborator is a place to create with agents.
+- [collabs-inc/collab-canvas](https://github.com/collabs-inc/collab-canvas) - Collab Canvas is a place to create with agents.
 - [codeany-ai/open-agent-sdk-typescript](https://github.com/codeany-ai/open-agent-sdk-typescript) - Agent-SDK without CLI dependencies, as an alternative to claude-agent-sdk, completely open source
 - [chenglou/pretext](https://github.com/chenglou/pretext) - Fast, accurate & comprehensive text measurement & layout
 - [LitoMore/simple-icons-cdn](https://github.com/LitoMore/simple-icons-cdn) - 🎨 Colorable and resizable CDN for Simple Icons
