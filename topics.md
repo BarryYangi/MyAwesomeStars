@@ -2040,6 +2040,7 @@
 
 ## others 
 
+- [JosssphZhou/dji-vibe-mic](https://github.com/JosssphZhou/dji-vibe-mic) - Vibe Mic 3 maps DJI Mic 3 transmitter buttons to customizable macOS shortcuts over USB. Forked from Misakago/dji-vibe-mic.
 - [yetone/alma](https://github.com/yetone/alma) - AI agent harness and the GUI client for herdr on macOS, Windows, Linux, iPhone and Android
 - [UsefulSoftwareCo/executor](https://github.com/UsefulSoftwareCo/executor) - The missing integration layer for AI agents. Let them call any OpenAPI / MCP / GraphQL / custom js functions in secure environment.
 - [0kzh/glisse](https://github.com/0kzh/glisse) - iOS 26 Liquid Glass for the web
